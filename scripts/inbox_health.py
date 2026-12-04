@@ -293,6 +293,8 @@ def check_sending(inboxes, sends, days, bounce_pause, bounce_watch, max_per_day,
             notes.append(f"daily_limit {limit} is over {max_per_day}")
         if st["sent"] and st["sent"] < 50:
             notes.append("under 50 sends, bounce rate is noisy")
+        if v == "ok" and (peak > max_per_day or limit > max_per_day):
+            v = "watch"
         out["inboxes"].append({"inbox": e, "sent": st["sent"], "bounced": st["bounced"],
                                "bounce_pct": r, "verdict": v, "peak_per_day": peak, "notes": notes})
 
@@ -353,7 +355,8 @@ def main():
     with open(a.out, "w") as f:
         json.dump(report, f, indent=2)
 
-    print(f"dns via {RESOLVER_NAME}")
+    if report["dns"]:
+        print(f"dns via {RESOLVER_NAME}")
     for r in report["dns"]:
         tag = "FAIL" if r["fails"] else ("warn" if r["warns"] else "ok")
         print(f"\n[{tag}] {r['domain']}")

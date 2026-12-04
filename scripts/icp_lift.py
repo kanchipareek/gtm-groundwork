@@ -15,6 +15,7 @@ stdlib only. usage:
 import argparse
 import csv
 import json
+import os
 import random
 import statistics
 from collections import Counter
@@ -186,6 +187,7 @@ def main():
             "pct_shuffles_where_holdout_won_scored_higher": round(100 * base_test_wins / max(len(base), 1)),
         },
     }
+    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     with open(a.out, "w") as f:
         json.dump(result, f, indent=2)
 
