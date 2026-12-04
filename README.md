@@ -30,7 +30,8 @@ claude code asks you to trust the folder the first time. hooks only run after yo
 
 1. download this folder, `cd` into it in terminal, run `claude`, say yes to trusting the folder
 2. type `/outbound` (or `/new-client` first if you're setting it up for someone else)
-3. for lookups install the deepline cli and log in. for sending, load `outputs/send-ready.csv` into your sender
+3. windows: if `python3` prints "Python was not found", change `python3` to `python` in `.claude/settings.json`
+4. for lookups install the deepline cli and log in. for sending, load `outputs/send-ready.csv` into your sender
 
 ## inbox health
 
