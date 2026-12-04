@@ -1,0 +1,51 @@
+company,industry,company_size,region,tools,signer_title
+sample-lost-01,agency,1-10,apac,salesforce;pipedrive;outreach,ceo
+sample-lost-02,edtech,1-10,eu,zapier;outreach;instantly,revops lead
+sample-lost-03,edtech,51-200,apac,salesforce;gong;zapier,cro
+sample-lost-04,edtech,11-50,eu,apollo;outreach;pipedrive,marketing director
+sample-lost-05,ecommerce,201-500,eu,hubspot;gong;zapier,sdr manager
+sample-lost-06,cybersecurity,11-50,us,segment;outreach,cro
+sample-lost-07,ecommerce,51-200,uk,notion;instantly;salesforce,head of growth
+sample-lost-08,saas,11-50,apac,hubspot,founder
+sample-lost-09,edtech,201-500,apac,pipedrive;outreach,head of growth
+sample-lost-10,fintech,201-500,uk,hubspot,vp sales
+sample-lost-11,ecommerce,1-10,apac,zapier;segment;hubspot,vp sales
+sample-lost-12,logistics,201-500,apac,zapier;notion,sdr manager
+sample-lost-13,cybersecurity,51-200,uk,segment,cro
+sample-lost-14,cybersecurity,1-10,eu,segment;outreach;gong,head of growth
+sample-lost-15,fintech,11-50,uk,instantly;notion,head of growth
+sample-lost-16,fintech,201-500,apac,apollo;outreach,revops lead
+sample-lost-17,ecommerce,201-500,apac,segment;pipedrive;hubspot,ceo
+sample-lost-18,logistics,51-200,apac,pipedrive;segment;hubspot,marketing director
+sample-lost-19,ecommerce,51-200,apac,zapier;outreach;segment,sdr manager
+sample-lost-20,logistics,201-500,uk,pipedrive,sdr manager
+sample-lost-21,saas,201-500,us,notion,founder
+sample-lost-22,healthtech,1-10,eu,pipedrive;apollo;segment,marketing director
+sample-lost-23,logistics,51-200,apac,outreach;segment,cro
+sample-lost-24,cybersecurity,1-10,us,gong;salesforce,revops lead
+sample-lost-25,saas,1-10,uk,salesforce,head of growth
+sample-lost-26,healthtech,11-50,uk,notion,sdr manager
+sample-lost-27,agency,51-200,uk,salesforce;outreach;segment,founder
+sample-lost-28,fintech,500+,us,gong,cro
+sample-lost-29,fintech,500+,uk,pipedrive;notion;outreach,founder
+sample-lost-30,logistics,500+,apac,gong;salesforce;hubspot,revops lead
+sample-lost-31,logistics,1-10,apac,zapier,sdr manager
+sample-lost-32,logistics,201-500,uk,pipedrive,marketing director
+sample-lost-33,agency,500+,apac,zapier,sdr manager
+sample-lost-34,logistics,11-50,us,notion;gong,cro
+sample-lost-35,edtech,51-200,us,outreach;segment,sdr manager
+sample-lost-36,ecommerce,51-200,eu,apollo;segment,revops lead
+sample-lost-37,saas,500+,uk,notion;gong,founder
+sample-lost-38,cybersecurity,500+,uk,pipedrive,sdr manager
+sample-lost-39,fintech,51-200,uk,segment;notion;hubspot,marketing director
+sample-lost-40,cybersecurity,500+,eu,outreach;gong;instantly,marketing director
+sample-lost-41,cybersecurity,51-200,eu,zapier;instantly;notion,cro
+sample-lost-42,ecommerce,51-200,us,salesforce,vp sales
+sample-lost-43,cybersecurity,51-200,eu,outreach,founder
+sample-lost-44,ecommerce,51-200,uk,gong,cro
+sample-lost-45,healthtech,51-200,us,zapier,ceo
+sample-lost-46,fintech,1-10,eu,gong;apollo;segment,sdr manager
+sample-lost-47,healthtech,1-10,eu,segment;instantly,sdr manager
+sample-lost-48,edtech,201-500,us,salesforce,ceo
+sample-lost-49,agency,1-10,uk,apollo,founder
+sample-lost-50,cybersecurity,201-500,eu,pipedrive;outreach;notion,marketing director

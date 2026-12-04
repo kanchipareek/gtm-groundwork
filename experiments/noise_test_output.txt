@@ -1,0 +1,27 @@
+
+1) no real pattern, rule as written (2x, no minimum)
+  runs: 1000
+  traits kept: median 4.0, min 0, max 10
+  runs with zero traits kept: 3
+  runs where held-out won deals scored higher than lost: 418
+
+2) no real pattern, 2x + seen in >= 5 won deals
+  runs: 1000
+  traits kept: median 3.0, min 0, max 9
+  runs with zero traits kept: 7
+  runs where held-out won deals scored higher than lost: 418
+
+3) planted pattern (fintech), 2x + >= 5 won
+  runs: 1000
+  traits kept: median 3.0, min 1, max 8
+  runs with zero traits kept: 0
+  runs where held-out won deals scored higher than lost: 784
+  runs that found the planted trait (industry=fintech): 994
+
+4) shuffle check, no real pattern, 200 runs
+  traits the 2x rule kept: 691
+  of those, marked 'holds up' (p < 0.05): 4
+
+5) shuffle check, planted fintech pattern, 200 runs
+  runs where fintech kept AND marked 'holds up': 195
+  other (fake) traits kept: 465, marked 'holds up': 6

@@ -1,0 +1,51 @@
+company,industry,company_size,region,tools,signer_title
+sample-won-01,ecommerce,11-50,uk,salesforce;hubspot;gong,founder
+sample-won-02,saas,1-10,uk,salesforce;pipedrive;hubspot,head of growth
+sample-won-03,fintech,500+,apac,zapier,head of growth
+sample-won-04,fintech,51-200,eu,hubspot;apollo,vp sales
+sample-won-05,edtech,1-10,eu,salesforce;notion,revops lead
+sample-won-06,fintech,201-500,us,segment,cro
+sample-won-07,saas,11-50,eu,instantly;outreach;salesforce,founder
+sample-won-08,fintech,201-500,eu,pipedrive,vp sales
+sample-won-09,fintech,500+,uk,gong,head of growth
+sample-won-10,ecommerce,51-200,us,gong;zapier,head of growth
+sample-won-11,fintech,11-50,eu,pipedrive;gong,head of growth
+sample-won-12,agency,11-50,uk,segment;apollo,cro
+sample-won-13,fintech,11-50,uk,notion;pipedrive,sdr manager
+sample-won-14,fintech,11-50,apac,salesforce,founder
+sample-won-15,fintech,1-10,eu,segment;zapier;gong,revops lead
+sample-won-16,saas,51-200,uk,apollo;segment,founder
+sample-won-17,healthtech,51-200,uk,zapier;outreach,ceo
+sample-won-18,fintech,51-200,uk,hubspot;salesforce,ceo
+sample-won-19,fintech,500+,uk,salesforce;notion;segment,vp sales
+sample-won-20,fintech,500+,uk,apollo;gong;pipedrive,cro
+sample-won-21,fintech,11-50,uk,instantly;segment;zapier,founder
+sample-won-22,fintech,1-10,us,zapier;outreach;notion,head of growth
+sample-won-23,fintech,500+,uk,instantly,cro
+sample-won-24,healthtech,500+,apac,zapier,head of growth
+sample-won-25,fintech,201-500,eu,outreach;salesforce,marketing director
+sample-won-26,fintech,51-200,us,hubspot;salesforce;notion,head of growth
+sample-won-27,healthtech,51-200,apac,segment;apollo;pipedrive,head of growth
+sample-won-28,fintech,1-10,us,segment,founder
+sample-won-29,edtech,201-500,apac,apollo,head of growth
+sample-won-30,edtech,1-10,apac,apollo,cro
+sample-won-31,fintech,11-50,uk,gong;pipedrive,cro
+sample-won-32,saas,51-200,us,notion,ceo
+sample-won-33,fintech,11-50,us,zapier;apollo;hubspot,founder
+sample-won-34,fintech,500+,uk,pipedrive,ceo
+sample-won-35,fintech,51-200,uk,notion;zapier,revops lead
+sample-won-36,fintech,51-200,us,apollo;gong,ceo
+sample-won-37,agency,11-50,eu,salesforce;notion;outreach,founder
+sample-won-38,cybersecurity,500+,eu,gong;apollo,ceo
+sample-won-39,fintech,1-10,us,gong;salesforce;apollo,vp sales
+sample-won-40,agency,500+,apac,outreach;instantly;notion,cro
+sample-won-41,fintech,51-200,us,salesforce,ceo
+sample-won-42,fintech,201-500,apac,gong,ceo
+sample-won-43,fintech,500+,uk,apollo;zapier;hubspot,marketing director
+sample-won-44,fintech,11-50,uk,instantly;hubspot,founder
+sample-won-45,fintech,11-50,apac,pipedrive;apollo;outreach,ceo
+sample-won-46,agency,11-50,us,pipedrive;outreach,marketing director
+sample-won-47,fintech,51-200,eu,outreach;notion,head of growth
+sample-won-48,agency,1-10,eu,outreach;pipedrive;instantly,revops lead
+sample-won-49,saas,1-10,eu,zapier;instantly,vp sales
+sample-won-50,edtech,51-200,eu,hubspot;salesforce,marketing director
