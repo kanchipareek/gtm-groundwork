@@ -39,7 +39,7 @@ If yes, ask them to drop the files in `data/` as closed-won.csv and closed-lost.
 ## step 3: check the inboxes
 
 Ask which domains they send cold email from. Follow `.claude/skills/inbox-health/SKILL.md`. If anything fails, show the fix and say: "i'd fix these before sending. want to keep going and fix them later, or stop here?"
-Warn if the domains are brand new: new inboxes need about 2 to 3 weeks of warmup before real sends.
+Warn if the domains are brand new: new inboxes need about 2 to 4 weeks of warmup before real sends.
 
 ## step 4: find companies and people
 

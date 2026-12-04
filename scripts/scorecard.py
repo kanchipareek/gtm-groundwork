@@ -5,8 +5,8 @@ stdlib only. usage:
   python3 scripts/scorecard.py --stats data/campaign-stats.csv [--people outputs/people.csv]
 
 Diagnosis rules (change the thresholds with flags):
-  delivery: bounce > 3% overall
-  list:     bounce > 3% in one campaign, or wrong-person replies > 20% of replies
+  delivery: bounce > 2% overall
+  list:     bounce > 2% in one campaign, or wrong-person replies > 20% of replies
   copy:     delivery fine but reply rate < 1%
   offer:    replies come in but interested / replies < 20%
 """
@@ -31,7 +31,7 @@ def main():
     ap.add_argument("--stats", default="data/campaign-stats.csv")
     ap.add_argument("--people", default="outputs/people.csv")
     ap.add_argument("--min-group", type=int, default=50)
-    ap.add_argument("--bounce-max", type=float, default=3.0)
+    ap.add_argument("--bounce-max", type=float, default=2.0)
     ap.add_argument("--reply-min", type=float, default=1.0)
     ap.add_argument("--interested-of-replies-min", type=float, default=20.0)
     ap.add_argument("--wrong-person-max", type=float, default=20.0)

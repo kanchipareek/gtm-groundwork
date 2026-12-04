@@ -20,8 +20,8 @@ Never say: [comma separated phrases, e.g. quick question, hope this finds you we
 
 # Sending
 Sending domains: [comma separated, never the main domain]
-Caps: 25 emails per inbox per day, 3 inboxes per domain, pause any inbox over 3% bounces.
-New domains warm up 2 to 3 weeks before real sends.
+Caps: 25 emails per inbox per day, 3 inboxes per domain, pause any inbox over 2% bounces.
+New domains warm up 2 to 4 weeks before real sends. Watch Google Postmaster Tools: spam rate under 0.1%, never 0.3%.
 Sender: my own python sender. Nothing is sent from Claude. The handoff file is outputs/send-ready.csv.
 
 # Tools

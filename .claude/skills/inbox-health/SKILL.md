@@ -25,5 +25,5 @@ description: Check cold email sending domains and inboxes before launch and ever
 
 Rules the thresholds come from (keep these in mind when explaining, don't add new ones):
 - gmail requires SPF and DKIM, From aligned with one of them, and a DMARC record for bulk senders (5,000+ a day to personal gmail), and asks for a spam rate under 0.1%, never 0.3%.
-- bounce over 3% = pause, over 2% = watch (change with --bounce-pause / --bounce-watch).
+- bounce over 2% = pause, over 1% = watch (change with --bounce-pause / --bounce-watch).
 - 25 emails per inbox per day and 3 inboxes per domain are this setup's caps (change with --max-per-day / --max-per-domain).
