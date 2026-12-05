@@ -4,6 +4,26 @@ a claude code workspace for running cold outbound, start to finish. open the fol
 
 ![workspace](docs/workspace-tree.png)
 
+## how to use it (no coding needed)
+
+**you need 3 things:**
+- [claude code](https://claude.com/claude-code). the desktop app works, so does the terminal version
+- [python 3](https://www.python.org/downloads/). on windows, tick "add python to PATH" when you install it
+- a [deepline](https://deepline.com) account, only if you want it to look up people and emails. everything else works without it
+
+**then:**
+1. get the folder. click the green **code** button on this page, then **download ZIP**, and unzip it. (or `git clone` it if you know git)
+2. open that folder in claude code. desktop app: pick the folder when you start a session. terminal: `cd` into the folder and type `claude`
+3. it asks if you trust the folder. say yes. that's what turns on the safety checks
+4. type `/outbound` and hit enter. it walks you through everything and asks before each step. setting it up for a client? type `/new-client` first
+5. when it's done you get `outputs/send-ready.csv`. load that into whatever tool you send email with. nothing ever sends from claude
+
+**if something breaks:**
+- windows says "Python was not found": open `.claude/settings.json` and change every `python3` to `python`
+- lookups fail: install the deepline cli and log in first (see `docs/connections.md`)
+
+heads up: the files in `data/` and `experiments/` are fake demo data, so you can try it before putting your own stuff in.
+
 inspired by michel lieben's "how to use claude code for gtm" article. built around three opinions:
 1. **python does the counting, claude does the judgement.** every number in an output file comes from a script.
 2. **deliverability first.** domains get checked before anything is written.
@@ -25,13 +45,6 @@ inspired by michel lieben's "how to use claude code for gtm" article. built arou
 - `docs/connections.md`: deepline, dns, sender, crm exports
 
 claude code asks you to trust the folder the first time. hooks only run after you say yes.
-
-## setup
-
-1. download this folder, `cd` into it in terminal, run `claude`, say yes to trusting the folder
-2. type `/outbound` (or `/new-client` first if you're setting it up for someone else)
-3. windows: if `python3` prints "Python was not found", change `python3` to `python` in `.claude/settings.json`
-4. for lookups install the deepline cli and log in. for sending, load `outputs/send-ready.csv` into your sender
 
 ## inbox health
 
